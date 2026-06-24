@@ -1,0 +1,11 @@
+services:
+  mainpage:
+    build: .
+    container_name: mainpage
+    restart: unless-stopped
+    networks:
+      - proxy_net
+
+networks:
+  proxy_net:
+    external: true
